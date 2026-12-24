@@ -1,0 +1,33 @@
+﻿# Build output
+[Bb]in/
+[Oo]bj/
+artifacts/
+dist/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# IDE
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+secrets.json
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Generated installer payload
+HXInstaller/LauncherPayload/
